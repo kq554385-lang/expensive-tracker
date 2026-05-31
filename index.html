@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kufal // Next-Gen Password Vault</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>   
+<body>
+
+    <div class="vault-card">
+        <header>
+            <div class="shield-logo"><i class="fa-solid fa-vault"></i></div>
+            <h1 Authenciation <span>Secure</span></h1>
+            <p>Generate bulletproof keys with dynamic human oversight.</p>
+        </header>
+
+        <div class="display-container">
+            <input type="text" id="password-display" readonly placeholder="Click Generate...">
+            <button id="copy-btn" title="Copy to Clipboard">
+                <i class="fa-regular fa-copy"></i>
+            </button>
+        </div>
+
+        <div class="strength-meter">
+            <div id="strength-bar" class="bar"></div>
+            <span id="strength-text">Strength: Waiting...</span>
+        </div>
+
+        <div class="controls-grid">
+            <div class="length-setting">
+                <div class="label-row">
+                    <span>Password Length</span>
+                    <span id="length-val">12</span>
+                </div>
+                <input type="range" id="length-slider" min="6" max="30" value="12">
+            </div>
+
+            <div class="checkbox-wrapper">
+                <label class="custom-check">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="checkmark"></span> Upper Case (A-Z)
+                </label>
+                <label class="custom-check">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="checkmark"></span> Lower Case (a-z)
+                </label>
+                <label class="custom-check">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="checkmark"></span> Include Numbers (0-9)
+                </label>
+                <label class="custom-check">
+                    <input type="checkbox" id="symbols">
+                    <span class="checkmark"></span> Special Symbols (@#$)
+                </label>
+            </div>
+        </div>
+
+        <button id="generate-btn" class="action-btn">
+            Generate Key <i class="fa-solid fa-key"></i>
+        </button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
